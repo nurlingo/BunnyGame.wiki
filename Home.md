@@ -44,7 +44,7 @@ Tap the screen to give the hero impulse up, the hero falls on the ground because
 * Classes
   * Game scene scroller class 
 * SKS
-  * [list SKS files you will need to create]
+  * GameScene, Hero, Obstacle
 
 [Back to top ^](#)
 
@@ -55,24 +55,24 @@ Tap the screen to give the hero impulse up, the hero falls on the ground because
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* Design the core mechanics, decide on levels and assets.
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Build the version one with a hero, obstacles and scroller
 
 #### Week 3
-* [goals for the week]
+* Test the core mechanics, test with users
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* Add score and points, test more
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Test and polish
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Submit
 
 [Back to top ^](#)
