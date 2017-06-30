@@ -1,7 +1,6 @@
 ## Table of Contents
   * [Game Design](#game-design)
     * [Objective](#objective)
-Stay alive as long as possible
     * [Gameplay Mechanics](#gameplay-mechanics)
     * [Level Design](#level-design)
   * [Technical](#technical)
@@ -21,13 +20,13 @@ Stay alive as long as possible
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+Stay alive flying through the corridor 
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+The hero has to keep his bunny over the ground flying and avoiding the obstacles. The user taps the screen to give the hero a flying impulse.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+An endless corridor with obstacles growing out of ceiling and ground with a gap in between. The gap is the goal to fly through.
 
 [Back to top ^](#)
 
@@ -36,14 +35,14 @@ Stay alive as long as possible
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* One scene: endless corridor
 
 #### Controls/Input
-[describe the control scheme used in the game]
+Tap the screen to give the hero impulse up, the hero falls on the ground because of the gravity.
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * Game scene scroller class 
 * SKS
   * [list SKS files you will need to create]
 
