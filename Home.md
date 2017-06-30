@@ -1,6 +1,7 @@
 ## Table of Contents
   * [Game Design](#game-design)
     * [Objective](#objective)
+Stay alive as long as possible
     * [Gameplay Mechanics](#gameplay-mechanics)
     * [Level Design](#level-design)
   * [Technical](#technical)
